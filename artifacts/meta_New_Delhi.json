@@ -1,0 +1,21 @@
+{
+  "city": "New Delhi",
+  "lookback": 48,
+  "feature_cols": [
+    "temperature_celsius",
+    "humidity",
+    "pressure_mb",
+    "wind_kph",
+    "precip_mm",
+    "cloud",
+    "feels_like_celsius",
+    "uv_index",
+    "visibility_km"
+  ],
+  "target_col": "temperature_celsius",
+  "target_idx": 0,
+  "n_train": 562,
+  "n_test": 100,
+  "model_path": "models\\lstm_New_Delhi.keras",
+  "scaler_path": "artifacts\\scaler_New_Delhi.joblib"
+}
